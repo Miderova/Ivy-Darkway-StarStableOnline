@@ -1,0 +1,41 @@
+.hero{
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end; /* Выравнивание по нижнему краю */
+
+    padding-bottom: 8.5rem; /* Отступ снизу */
+
+    height: 100vh; /* Закрывает весь экран при входе на сайт*/ 
+    background-image:
+    url("../images/megal.png"),  /* Фоновое изображение */
+    linear-gradient(to bottom, #141313, #050505, #090926 50%, #141313);  /* Градиент от черного к темно-серому */
+
+    background-size: 8px, auto; /* Размеры фона: 8px для изображения и авто для градиента */
+}
+
+.hero-title{
+    background-image: linear-gradient(to right, var(--blue-start), var(--blue-end)); /* Градиент текста */
+    -webkit-background-clip: text; /* Обрезка фона по тексту */
+    -webkit-text-fill-color: transparent; /* Прозрачный цвет текста */
+
+    text-align: center; /* Выравнивание текста по центру */
+    font-size: 10rem; /* Размер текста */
+    font-weight: 700; /* Жирность текста */
+    text-transform: uppercase; /* Преобразование текста в верхний регистр */
+    letter-spacing: -3%; /* Межбуквенный интервал */
+
+    filter: drop-shadow(0 4px 40px rgba(0, 0, 0, 1)); /* Фильтр тени текста */
+
+    position: relative; /* Относительное позиционирование для псевдоэлемента */
+    z-index: 1; /* Установка z-index для текста */
+}
+
+.hero-image{
+    position:relative;
+    z-index: 2; /* Установка z-index для изображения */
+    display: block; /* Отображение изображения как блочного элемента */
+    margin: 0 auto; /* Центрирование изображения */
+    max-width: 50rem; /* Ширина изображения */
+    height: auto; /* Автоматическая высота изображения */
+    top: -65px; /* Позиционирование по вертикали */
+}
