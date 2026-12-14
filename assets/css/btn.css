@@ -1,7 +1,7 @@
 .btn {
   display: inline-flex;
   align-items: center;
-  padding: 1.3rem 2.8rem;
+  padding: 0.8125em 1.75em;
 
   font-family: "Lora", serif;
   font-size: 1.6rem;
@@ -10,11 +10,37 @@
 
   color: var(--primary);
   background-color: var(--light);
-  border-radius: 4.4rem;
+  border-radius: 2.75em;
 }
 
 .btn-item{
-    width: 2rem;
-    height: 2rem;
-    margin-right: 0.8rem;
+    width: 1.25em; /* было 2rem поделили на 16 получилось 1.25em */
+    height: 1.25em;
+    margin-right: 0.5em;
+}
+
+.btn-footer{
+  text-align: center;
+}
+
+.btn--large{
+  font-size: 2.4rem;
+  text-transform: uppercase;
+
+}
+
+.btn--shadow{
+  /* Добавляем плавность для тени и движения */
+  transition: transform 0.25s ease, box-shadow 0.25s ease, background-color 0.25s ease;
+}
+/* При наведении тень загорается и кнопка чуть всплывает */
+.btn--shadow:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 28px rgba(108, 110, 237, 0.75);
+}
+
+/* Мягкое нажатие при клике */
+.btn--shadow:active {
+  transform: translateY(-1px);
+  box-shadow: 0 5px 15px rgba(108, 110, 237, 0.5);
 }

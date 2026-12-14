@@ -3,7 +3,7 @@
     flex-direction: column;
     justify-content: flex-end; /* Выравнивание по нижнему краю */
 
-    padding-bottom: 8.5rem; /* Отступ снизу */
+    padding-bottom: 4.5rem; /* Отступ снизу */
 
     height: 100vh; /* Закрывает весь экран при входе на сайт*/ 
     background-image:
@@ -14,7 +14,9 @@
 }
 
 .hero-title{
+
     background-image: linear-gradient(to right, var(--blue-start), var(--blue-end)); /* Градиент текста */
+        background-clip: text;
     -webkit-background-clip: text; /* Обрезка фона по тексту */
     -webkit-text-fill-color: transparent; /* Прозрачный цвет текста */
 
@@ -28,14 +30,44 @@
 
     position: relative; /* Относительное позиционирование для псевдоэлемента */
     z-index: 1; /* Установка z-index для текста */
+
+
+     line-height: 1; /* Делаем высоту строки равной размеру шрифта (убирает невидимые поля сверху и снизу букв) */
 }
 
 .hero-image{
     position:relative;
     z-index: 2; /* Установка z-index для изображения */
     display: block; /* Отображение изображения как блочного элемента */
-    margin: 0 auto; /* Центрирование изображения */
-    max-width: 50rem; /* Ширина изображения */
+    margin: -4rem auto 0;  /* Отступы: сверху -4rem (наезд на текст), по бокам auto (центр), снизу 0 */
+    width: 50rem; /* Ширина изображения */
     height: auto; /* Автоматическая высота изображения */
-    top: -65px; /* Позиционирование по вертикали */
+}
+
+.hero-text{
+    position: relative;
+    top:-20em;
+}
+
+.hero-text-col {
+    display: flex;
+    justify-content: space-between;
+}
+
+.hero-list--right{
+    text-align: right;
+}
+
+
+.hero-list-title{
+    font-weight: 300;
+    font-size: 2.2rem;
+    color: var(--gray-text);
+}
+
+.hero-list-text{
+    font-size: 3.2rem;
+    font-weight: 500;
+    margin-left: 0;
+    color: var(--light);
 }
